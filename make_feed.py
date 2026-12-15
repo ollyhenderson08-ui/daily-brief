@@ -47,7 +47,7 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
     <title>The Daily Brief: AI, Tech &amp; Cyber Security</title>
     <link>{base}/</link>
     <language>en</language>
-    <description>A private daily briefing on AI, technology and cyber security, for security professionals in financial services. Researched and produced with Anthropic's Claude.</description>
+    <description>A private 20-minute daily briefing on AI, technology and cyber security, for tech product managers working with engineering in financial services. Researched and produced with Anthropic's Claude.</description>
     <itunes:author>The Daily Brief</itunes:author>
     <itunes:image href="{base}/cover.png"/>
     <itunes:category text="Technology"/>
