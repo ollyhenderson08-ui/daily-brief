@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>The Daily Brief: AI, Tech &amp; Cyber Security</title>
+    <link>https://raw.githubusercontent.com/ollyhenderson08-ui/daily-brief/main/</link>
+    <language>en</language>
+    <description>A private daily briefing on AI, technology and cyber security, for security professionals in financial services. Researched and produced with Anthropic's Claude.</description>
+    <itunes:author>The Daily Brief</itunes:author>
+    <itunes:image href="https://raw.githubusercontent.com/ollyhenderson08-ui/daily-brief/main/cover.png"/>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Daily Brief – Tuesday 15 December 2026</title>
+      <description>AI agents are turning fresh patches into mass compromise in hours: the NemesIIS IIS flaw was exploited against dozens of US government servers within a day of Microsoft's fix, and Group-IB reports AI driven intrusions at 54 financial firms. Plus this week's patch priorities (Fortinet, Cisco email gateway, TeamCity, HashiCorp Terraform breach); the N0n extortion claim against HSBC and the third-party angle; AJ Bell and the Akira takedown; Dario Amodei on 60 Minutes, Jamie Dimon and Fed chair Kevin Warsh on AI and cyber risk; the elliptic-curve fallout and Anthropic's lockup expiry; and an explainer on identity for AI agents.</description>
+      <enclosure url="https://raw.githubusercontent.com/ollyhenderson08-ui/daily-brief/main/episodes/the-daily-brief-2026-12-15.mp3" length="24351885" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-brief-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
+      <itunes:duration>00:33:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
